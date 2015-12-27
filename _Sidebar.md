@@ -1,3 +1,3 @@
-[mysql-backup-failed](https://github.com/acholt-cookbooks/mediawiki_backup/wiki/Troubleshooting#mysql-backup-failed)
+*[MySQL Backup Failed](https://github.com/acholt-cookbooks/mediawiki_backup/wiki/Troubleshooting#mysql-backup-failed)
 
-[xml-dump-failed](https://github.com/acholt-cookbooks/mediawiki_backup/wiki#xml-dump-failed)
+*[XML Dump Failed](https://github.com/acholt-cookbooks/mediawiki_backup/wiki#xml-dump-failed)
