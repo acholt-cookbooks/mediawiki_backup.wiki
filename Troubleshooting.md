@@ -49,7 +49,7 @@ Backup Failed
 
 The problem is you are using an old version of MediaWiki prior version 1.16 which require a file called AdminSettings.php with the Database credentials which been depreciated. 
  1. You can upgrade the MediaWiki version to at least 1.16 or above.
- 2. Create a file called AdminSettings.php with the content below in the root directory of the MediaWiki installation. See [MediaWIki](https://www.mediawiki.org/wiki/Manual:AdminSettings.php) page on this for more details.
+ 2. Create a file called AdminSettings.php with the content below in the root directory of the MediaWiki installation.
 ```php
 <?php
 /* Database authentication credentials */
@@ -60,3 +60,4 @@ $wgDBadminpassword  = 'adminpass';
 $wgEnableProfileInfo = false;
 ?>
 ```
+See [MediaWIki](https://www.mediawiki.org/wiki/Manual:AdminSettings.php) page on this for more details.
