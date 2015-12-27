@@ -1,4 +1,4 @@
-Welcome to the mediawiki_backup wiki!
+#Welcome to the mediawiki_backup wiki!
 
 # Troubleshooting
 
